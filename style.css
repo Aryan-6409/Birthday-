@@ -53,27 +53,27 @@ body {
 }
 
 .bg1 {
-    background-image: url("images/solo1.jpeg");
+    background-image: url("images/images/Screenshot_20261220_013141_Instagram.jpg");
     animation-delay: 0s;
 }
 
 .bg2 {
-    background-image: url("images/solo2.jpeg");
+    background-image: url("images/images/Screenshot_20261220_013121_Instagram.jpg");
     animation-delay: 5s;
 }
 
 .bg3 {
-    background-image: url("images/solo3.jpeg");
+    background-image: url("images/images/Screenshot_20261220_013105_Instagram.jpg");
     animation-delay: 10s;
 }
 
 .bg4 {
-    background-image: url("images/solo4.jpeg");
+    background-image: url("images/images/Screenshot_20261220_013059_Instagram.jpg");
     animation-delay: 15s;
 }
 
 .bg5 {
-    background-image: url("images/solo5.jpeg");
+    background-image: url("images/images/Screenshot_20261220_013053_Instagram.jpg");
     animation-delay: 20s;
 }
 
