@@ -13,7 +13,7 @@
    your friendship started.
 */
 
-const friendshipStart = new Date("2019-04-04");
+const friendshipStart = new Date("2009-04-06");
 
 const daysCounter = document.getElementById("daysCounter");
 
